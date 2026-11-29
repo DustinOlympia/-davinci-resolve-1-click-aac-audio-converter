@@ -51,6 +51,7 @@ After installation, right-click a supported video file and choose:
 ```text
 Convert for DaVinci Resolve
 ```
+<img width="712" height="830" alt="image" src="https://github.com/user-attachments/assets/9464e46e-5cf7-425b-9fbc-9a678cc11bb2" />
 
 ## Usage
 
